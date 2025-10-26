@@ -14,8 +14,8 @@ This is the special `.github` repository for the **Developer's Nightmare** organ
 
 GitHub gives special powers to repositories named `.github`:
 
-- 📝 **Organization Profile**: The `profile/README.md` is displayed on our organization's home page
-- 🔧 **Default Community Health Files**: Share issue templates, pull request templates, and contribution guidelines across all repos
+- 📝 **Organization Profile**: The `profile/README.md` is displayed on our organization's profile page
+- 🔧 **Default Community Health Files**: Repositories without their own can inherit issue templates, pull request templates, and contribution guidelines
 - 🎨 **Consistent Branding**: Define our organization's identity in one place
 
 ## 🚀 What's Inside?
@@ -50,7 +50,7 @@ Ready to remind the world that humans still write the best code? Here's how:
 
 1. 🌟 **Star our repos** - Show some love for human-crafted code
 2. 💬 **Start discussions** - Share your war stories and brilliant ideas
-3. 🔧 **Contribute** - Fresh perspectives welcome (AI-generated PRs... we can tell)
+3. 🔧 **Contribute** - Fresh perspectives welcome (thoughtful, well-reviewed contributions appreciated)
 4. 👀 **Watch our projects** - Stay updated on our latest nightmares and victories
 
 ## 📚 Learn More
